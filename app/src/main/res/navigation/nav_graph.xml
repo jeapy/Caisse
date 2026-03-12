@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.jpz.macaisse.app.ui.HomeFragment"
+        android:label="Accueil">
+
+        <action
+            android:id="@+id/action_home_to_articleList"
+            app:destination="@id/articleListFragment" />
+
+        <action
+            android:id="@+id/action_home_to_produitList"
+            app:destination="@id/produitListFragment" />
+
+        <action
+            android:id="@+id/action_home_to_commandeList"
+            app:destination="@id/commandeListFragment" />
+
+        <action
+            android:id="@+id/action_home_to_factureList"
+            app:destination="@id/factureListFragment" />
+    </fragment>
+
+    <!-- Articles -->
+    <fragment
+        android:id="@+id/articleListFragment"
+        android:name="com.jpz.macaisse.app.ui.article.ArticleListFragment"
+        android:label="Articles">
+
+        <action
+            android:id="@+id/action_articleList_to_articleForm"
+            app:destination="@id/articleFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/articleFormFragment"
+        android:name="com.jpz.macaisse.app.ui.article.ArticleFormFragment"
+        android:label="Article">
+
+        <argument
+            android:name="articleId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+    <!-- Produits -->
+    <fragment
+        android:id="@+id/produitListFragment"
+        android:name="com.jpz.macaisse.app.ui.produit.ProduitListFragment"
+        android:label="Produits">
+
+        <action
+            android:id="@+id/action_produitList_to_produitForm"
+            app:destination="@id/produitFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/produitFormFragment"
+        android:name="com.jpz.macaisse.app.ui.produit.ProduitFormFragment"
+        android:label="Produit">
+
+        <argument
+            android:name="produitId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+    <!-- Commandes -->
+    <fragment
+        android:id="@+id/commandeListFragment"
+        android:name="com.jpz.macaisse.app.ui.commande.CommandeListFragment"
+        android:label="Commandes">
+
+        <action
+            android:id="@+id/action_commandeList_to_commandeDetail"
+            app:destination="@id/commandeDetailFragment" />
+
+        <action
+            android:id="@+id/action_commandeList_to_commandeForm"
+            app:destination="@id/commandeFormFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/commandeDetailFragment"
+        android:name="com.jpz.macaisse.app.ui.commande.CommandeDetailFragment"
+        android:label="Détails commande">
+
+        <argument
+            android:name="commandeId"
+            app:argType="long" />
+
+        <action
+            android:id="@+id/action_commandeDetail_to_facture"
+            app:destination="@id/factureDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/commandeFormFragment"
+        android:name="com.jpz.macaisse.app.ui.commande.CommandeFormFragment"
+        android:label="Commande">
+
+        <argument
+            android:name="commandeId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+    <!-- Factures -->
+    <fragment
+        android:id="@+id/factureListFragment"
+        android:name="com.jpz.macaisse.app.ui.facture.FactureListFragment"
+        android:label="Factures">
+
+        <action
+            android:id="@+id/action_factureList_to_factureDetail"
+            app:destination="@id/factureDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/factureDetailFragment"
+        android:name="com.jpz.macaisse.app.ui.facture.FactureDetailFragment"
+        android:label="Facture">
+
+        <argument
+            android:name="commandeId"
+            app:argType="long" />
+    </fragment>
+
+</navigation>

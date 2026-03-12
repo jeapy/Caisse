@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="Accueil" />
+
+        <item
+            android:id="@+id/nav_articles"
+            android:icon="@drawable/ic_article"
+            android:title="Articles" />
+
+        <item
+            android:id="@+id/nav_produits"
+            android:icon="@drawable/ic_product"
+            android:title="Produits" />
+
+        <item
+            android:id="@+id/nav_commandes"
+            android:icon="@drawable/ic_order"
+            android:title="Commandes" />
+
+        <item
+            android:id="@+id/nav_factures"
+            android:icon="@drawable/ic_invoice"
+            android:title="Factures" />
+
+    </group>
+
+    <item android:title="Autres">
+        <menu>
+            <item
+                android:id="@+id/nav_settings"
+                android:icon="@drawable/ic_settings"
+                android:title="Paramètres" />
+
+            <item
+                android:id="@+id/nav_about"
+                android:icon="@drawable/ic_info"
+                android:title="À propos" />
+        </menu>
+    </item>
+
+</menu>

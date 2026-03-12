@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="red">#FFFF0000</color>
+    <color name="red_700">#FF6D071A</color>
+
+    <color name="yellow">#FFFFFF00</color>
+
+    <color name="green">#FF008000</color>
+    <color name="green_200">#FF00FF00</color>
+
+    <color name="pink_200">#FFE887B7</color>
+    <color name="pink_500">#FFFF1D8D</color>
+
+    <color name="pink_700">#FF990E53</color>
+    <color name="pink_900">#FF450A28</color>
+
+    <color name="brown_700">#FF4D301B</color>
+    <color name="brown_500">#FF654321</color>
+    <color name="brown_200">#FF655D21</color>
+
+
+    <color name="bleu_700">#FF213F65</color>
+    <color name="bleu_500">#FF356789</color>
+    <color name="bleu_200">#FF89B2DB</color>
+
+
+
+
+</resources>

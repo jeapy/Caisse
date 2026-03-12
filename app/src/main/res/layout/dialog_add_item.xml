@@ -1,0 +1,46 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Sélection produit -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilProduit"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="Sélectionner un produit"
+        app:startIconDrawable="@drawable/ic_product">
+
+        <AutoCompleteTextView
+            android:id="@+id/spinnerProduit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- Quantité -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilQuantite"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Quantité"
+        app:prefixText="× "
+        app:startIconDrawable="@drawable/ic_product">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etQuantite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:text="1" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>
